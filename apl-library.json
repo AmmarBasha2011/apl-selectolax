@@ -1,0 +1,20 @@
+{
+  "name": "selectolax",
+  "package": "selectolax",
+  "version": "1.0.0",
+  "title": "مكتبة selectolax — محلل HTML سريع للغة APL",
+  "description": "محلل HTML سريع. كلمات عربية للغة APL تلف حزمة selectolax.",
+  "entry": "selectolax_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "selectolax"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "selectolax"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-selectolax"
+}
